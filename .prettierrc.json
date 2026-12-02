@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json.schemastore.org/prettierrc",
+  "singleQuote": true,
+  "jsxSingleQuote": true,
+  "tabWidth": 2,
+  "useTabs": false,
+  "printWidth": 80,
+  "semi": true,
+  "trailingComma": "all",
+  "bracketSpacing": true,
+  "bracketSameLine": false,
+  "arrowParens": "always",
+  "endOfLine": "lf",
+  "proseWrap": "preserve",
+  "htmlWhitespaceSensitivity": "css",
+  "embeddedLanguageFormatting": "auto",
+  "plugins": ["@luzixu/prettier-plugin-block-padding"],
+  "blockPaddingRules": [
+    "multiline-blocks",
+    "multiline-expressions",
+    "multiline-class-members",
+    "property-method-boundaries"
+  ],
+  "blockPaddingScope": "all",
+  "blockPaddingMode": "around",
+  "blockPaddingLines": 1
+}
